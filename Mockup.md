@@ -1,1 +1,0 @@
-![mockup](/Users/step23/downloads/scan-page-009.jpg)
