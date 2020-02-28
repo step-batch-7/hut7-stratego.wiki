@@ -1,0 +1,1 @@
+![User Journey](https://user-images.githubusercontent.com/41767214/75516167-c6907d00-5a21-11ea-983b-638e5b7cbe15.jpg)
