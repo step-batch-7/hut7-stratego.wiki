@@ -8,3 +8,5 @@
 ![validPathofPiece](https://user-images.githubusercontent.com/58027796/75604470-e184ef00-5afe-11ea-9191-8b86f7c4798c.jpg)
 ![validMoveOfScout](https://user-images.githubusercontent.com/58027796/75604532-97e8d400-5aff-11ea-8a99-3ecb6cf215a5.jpg)
 ![movementOfPeices](https://user-images.githubusercontent.com/58027796/75604522-6c65e980-5aff-11ea-9864-ac8e1133a8ea.jpg)
+![win/lose page](https://user-images.githubusercontent.com/58025903/75604577-3d9c4300-5b00-11ea-9785-e78398333822.jpg)
+![declareWinnerPage](https://user-images.githubusercontent.com/58025903/75604592-599fe480-5b00-11ea-886b-2e8706f0e9ea.jpg)
