@@ -1,1 +1,10 @@
-![Home Page](designs/Homepage.png)Designs
+![Home Page](designs/Homepage.png)
+![Host Page](designs/Host Game.png)
+![Join Page](designs/Join Game.png)
+![Joining Page](designs/Joining Page.png)
+![Setup Page](designs/Setup Page.png)
+![Ready to fight](designs/Ready to fight.png)
+![Game Page](designs/Game Page.png)
+![Win Page](designs/Win Page.png)
+![Lose Page](designs/Lose Page.png)
+![Manual Page](designs/Manual Page.png)
