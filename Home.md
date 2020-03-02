@@ -1,1 +1,1 @@
-![homeImage](/home.png)
+![](image)
