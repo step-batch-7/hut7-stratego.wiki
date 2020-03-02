@@ -1,20 +1,20 @@
-###Home Page
+### Home Page
 ![Home Page](designs/Homepage.png)
-###Host Game
+### Host Game
 ![Host Page](designs/HostGame.png)
-###Join Game
+### Join Game
 ![Join Page](designs/JoinGame.png)
-###Joining Page
+### Joining Page
 ![Joining Page](designs/JoiningPage.png)
-###Setup Page
+### Setup Page
 ![Setup Page](designs/SetupPage.png)
-###Ready To Fight
+### Ready To Fight
 ![Ready to fight](designs/Readytofight.png)
-###Game Page
+### Game Page
 ![Game Page](designs/GamePage.png)
-###Win Page
+### Win Page
 ![Win Page](designs/WinPage.png)
-###Lose Page
+### Lose Page
 ![Lose Page](designs/LosePage.png)
-###Manual Page
+### Manual Page
 ![Manual Page](designs/ManualPage.png)
