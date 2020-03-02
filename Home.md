@@ -1,1 +1,1 @@
-Welcome to the hut7-stratego wiki!
+![](/home.png)
