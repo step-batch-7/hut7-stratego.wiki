@@ -1,5 +1,5 @@
 ![Home Page](designs/Homepage.png)
-![Host Page](designs/Host Game.png)
+![Host Page](designs/Host%20Game.png)
 ![Join Page](designs/Join Game.png)
 ![Joining Page](designs/Joining Page.png)
 ![Setup Page](designs/Setup Page.png)
